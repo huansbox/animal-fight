@@ -9,4 +9,4 @@
 - `v0.6/output/pdf/`：v0.6 控制板、四分揭露卡與 DM 指南。
 - `v1/`：v1 數值與相關歷史備份。
 
-目前規格請從 repo root [`AGENTS.md`](../AGENTS.md) 開始；本 session 狀態看 [`HANDOFF.md`](../HANDOFF.md)，團隊任務 v0.9 規則看 [`docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md`](../docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md)。
+目前規格請從 repo root [`AGENTS.md`](../AGENTS.md) 開始；接手狀態看 GitHub Issues，團隊任務 v0.9 規則看 [`docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md`](../docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md)。

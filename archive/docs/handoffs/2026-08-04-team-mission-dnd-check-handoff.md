@@ -2,7 +2,7 @@
 
 > 更新：2026-08-04
 > Branch：`feat/team-mission-dnd-check-design`
-> 狀態：已封存；內容停在 v0.8-M 四情境成人測試，後續已完成成人局、兒童局並進入 v0.9。現行接手狀態請看 repo root [`HANDOFF.md`](../../../HANDOFF.md)。
+> 狀態：已封存；內容停在 v0.8-M 四情境成人測試，後續已完成成人局、兒童局並進入 v0.9。現行接手狀態請看 GitHub Issues。
 
 ## 下個 session 從這裡開始
 

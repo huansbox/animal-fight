@@ -23,7 +23,7 @@
 | 動物猜猜看 | 132 題、三提示與全制霸存檔 | [`game/quiz/`](https://github.com/huansbox/animal-fight/tree/master/game/quiz) |
 | 歷史證據 | v0.2～v0.8 規則、測試、handoff 與舊列印包 | [`archive/`](https://github.com/huansbox/animal-fight/tree/master/archive) |
 
-架構、設計決策、新增動物 SOP 與當前狀態以 [`AGENTS.md`](https://github.com/huansbox/animal-fight/blob/master/AGENTS.md) 為準；本 session 狀態看 repo root [`HANDOFF.md`](https://github.com/huansbox/animal-fight/blob/master/HANDOFF.md)。
+架構、設計決策、新增動物 SOP 與當前狀態以 [`AGENTS.md`](https://github.com/huansbox/animal-fight/blob/master/AGENTS.md) 為準；接手狀態看 [GitHub Issues](https://github.com/huansbox/animal-fight/issues)。
 
 ## 專案階段
 
@@ -40,4 +40,4 @@
 | [Plan](Plan) | 執行中計畫快照 |
 | [Tech-Debt](Tech-Debt) | 技術債 — 利息排序與償還紀錄 |
 
-> wiki 是人類導覽快照；規格、待辦與決策正本在 `AGENTS.md`、`HANDOFF.md`、`docs/` 與 tracker。衝突時以 repo 為準。
+> wiki 是人類導覽快照；規格、待辦與決策正本在 `AGENTS.md`、`docs/` 與 GitHub Issues。衝突時以 repo 為準。

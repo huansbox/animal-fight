@@ -1,6 +1,6 @@
 # 執行中計畫
 
-> 快照日期：2026-08-10。**Source of truth = repo 的 [`AGENTS.md`](https://github.com/huansbox/animal-fight/blob/master/AGENTS.md)「當前狀態」、[`HANDOFF.md`](https://github.com/huansbox/animal-fight/blob/master/HANDOFF.md)、[`docs/plans/`](https://github.com/huansbox/animal-fight/tree/master/docs/plans) 與 [GitHub issues](https://github.com/huansbox/animal-fight/issues)。** 本頁只是導覽快照，衝突時以 repo 為準。
+> 快照日期：2026-08-10。**Source of truth = repo 的 [`AGENTS.md`](https://github.com/huansbox/animal-fight/blob/master/AGENTS.md)「當前狀態」、[`docs/plans/`](https://github.com/huansbox/animal-fight/tree/master/docs/plans) 與 [GitHub issues](https://github.com/huansbox/animal-fight/issues)。** 本頁只是導覽快照，衝突時以 repo 為準。
 
 ## 主戰場一：團隊任務 v0.9 實玩
 
