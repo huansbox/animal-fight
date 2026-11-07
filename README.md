@@ -41,7 +41,8 @@
 
 **放大版 Poker 尺寸測試**
 
-- 暫定底卡為 122×175mm 放大版 Poker；首批正式卡面已縮為 117×170mm，使用 A4 黑白雷射標籤紙，每張 A4 橫式排 2 張。
+- 暫定底卡為 122×175mm 放大版 Poker；正式卡面已縮為 117×170mm，使用 A4 黑白雷射標籤紙，每張 A4 橫式排 2 張。
+- 目前已有 48 張 V2 完整動物卡可列印：首批 16 張使用 [`output/pdf/animal-fight-v2-first-16-half-label-a4.pdf`](output/pdf/animal-fight-v2-first-16-half-label-a4.pdf)，第二批 32 張使用 [`output/pdf/animal-fight-v2-second-32-half-label-a4.pdf`](output/pdf/animal-fight-v2-second-32-half-label-a4.pdf)。第二批不重複首批動物。
 - 無圖測試版：[`card/print-size-test-122x175.html`](card/print-size-test-122x175.html)
 - 可直接列印 PDF：[`output/pdf/animal-fight-card-size-test-122x175.pdf`](output/pdf/animal-fight-card-size-test-122x175.pdf)
 - 目前試印大小可接受；重新取得放大版 Poker 後量測 3–5 張實物，再複核 117×170mm 卡面與貼歪容錯。
@@ -108,6 +109,8 @@ op run --env-file=.env -- uv run python batch_generate.py download       # 下�
 animal-fight/
 ├── card/
 │   ├── final_cards.html      # A4 列印版（132 張動物卡）
+│   ├── animal-cards-v2-first-16-half-label.html # 首批 16 張 V2 放大版 Poker 卡面
+│   ├── animal-cards-v2-second-32-half-label.html # 第二批 32 張 V2 放大版 Poker 卡面
 │   ├── print-size-test-122x175.html # 放大版 Poker 卡面尺寸測試
 │   ├── batch_generate.py     # Batch API 批次生成寫實圖片
 │   ├── generate_from_jsonl.py # 單張即時生成（舊版）
