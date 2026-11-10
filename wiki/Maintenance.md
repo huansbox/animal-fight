@@ -58,7 +58,7 @@ uv run python -m unittest card/test_audit_animal_skills.py
 
 - 動物底卡名義尺寸為 `122×175mm`，首批正式卡面為 `117×170mm`，A4 橫式每頁 2 張。
 - 正式團隊任務 PDF 是 [`team-mission-status-zone-cards-quarter-label-a4.pdf`](https://github.com/huansbox/animal-fight/blob/master/output/pdf/team-mission-status-zone-cards-quarter-label-a4.pdf) 與 [`storm-forest-rescue-reveal-cards-half-label-a4.pdf`](https://github.com/huansbox/animal-fight/blob/master/output/pdf/storm-forest-rescue-reveal-cards-half-label-a4.pdf)。
-- 黑白雷射列印，縮放固定 `100%`／「實際大小」，不要使用「符合頁面」。
+- 黑白雷射列印，縮放固定 `100%`／「實際大小」，不要使用「符合頁面」。解析度用 600 dpi 即可：卡面圖片有效解析度約 300 ppi，調到 1200 dpi 不會增加圖片細節。
 - v0.6 控制板、四分揭露卡與 DM 紙本指南已移到 [`archive/v0.6/output/pdf/`](https://github.com/huansbox/animal-fight/tree/master/archive/v0.6/output/pdf)，不要拿來當現行列印檔。
 
 ## 已知地雷
