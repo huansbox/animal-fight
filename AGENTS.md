@@ -19,7 +19,7 @@ animal-fight/
 │   ├── README.md             # 封存範圍與現行入口
 │   ├── v0.6/output/pdf/      # v0.6 實體測試包 PDF
 │   ├── v1/                   # v1 數值封存（歷史備份）
-│   └── docs/                 # 舊規則、測試、handoff 與設計迭代
+│   └── docs/                 # 舊規則、測試與設計迭代
 ├── card/                     # 卡片相關檔案
 │   ├── final_cards.html      # A4 全頁列印版（132 張動物卡，v2.5 數值）
 │   ├── animal-cards-v2-first-16-half-label.html # 首批 16 張 V2 圖片完整卡面（A4 二分標籤）
@@ -200,7 +200,7 @@ AI 自動執行步驟 1-9（數值 + prompt + HTML + 文件更新），完成後
 - **v0.6 舊實體測試包**：[`archive/docs/plans/2026-07-18-team-mission-physical-production.md`](archive/docs/plans/2026-07-18-team-mission-physical-production.md)（PDF 位於 `archive/v0.6/output/pdf/`，已被現行原型取代）
 - **v0.9 現行實體／DM 規格**：[`docs/plans/2026-07-19-team-mission-props-dm-web-design.md`](docs/plans/2026-07-19-team-mission-props-dm-web-design.md)（3 張寶物、2 張後援、3 張區域 Poker、4 張孩子用大型揭露卡、DM 隱藏裁定 Web App；正式列印 PDF 均已完成畫面 QA）
 - **v0.9 2d6 設計正本**：[`docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md`](docs/plans/2026-08-07-team-mission-v09-2d6-design-review.md)（`2d6` 核心、屬性 `3d6` 取高 2、技能 `＋1`、固定 DC 7／8、單向門檻、十二條隱藏基準與三寶物；原訂最小兒童回歸已由 owner 略過）
-- **歷史接手快照**：[`archive/docs/handoffs/`](archive/docs/handoffs/)；目前接手狀態看對應 GitHub Issue 的交接 comment
+- **接手狀態**：看對應 GitHub Issue 的交接 comment
 
 ### 動物大對決（battle-rules.md）
 - 賽制：淘汰賽，每輪 1 戰定勝負（進階：3 戰 2 勝）
@@ -238,7 +238,7 @@ AI 自動執行步驟 1-9（數值 + prompt + HTML + 文件更新），完成後
 - **動物圖片風格測試**：[`card/animal-image-style-3x4-comparison.html`](card/animal-image-style-3x4-comparison.html)（V1／V2／V3 × 非洲象、黑豹、河豚、行軍蟻，圖片框實際 114×70mm）；Prompt：[`card/img-prompt/animal-print-bplus-3x4.md`](card/img-prompt/animal-print-bplus-3x4.md)；PDF：[`output/pdf/animal-image-bplus-3x4-comparison.pdf`](output/pdf/animal-image-bplus-3x4-comparison.pdf)
 - **動物圖片風格定案**：V2「圖鑑平衡版」（五階灰階、中粗外輪廓、只保留物種辨識所需紋理）；四種測試動物全部採用 V2，V1／V3 僅保留為比較紀錄
 - **動作強度比較**：[`card/animal-action-v2-comparison.html`](card/animal-action-v2-comparison.html)（非洲獅、皇帝企鵝、紅毛猩猩、金剛鸚鵡 × 現有 V2／V2.1 輕度／V2.2 中度）；Prompt／QA：[`card/img-prompt/animal-action-v2-comparison.md`](card/img-prompt/animal-action-v2-comparison.md)；PDF：[`output/pdf/animal-action-v2-comparison-a4.pdf`](output/pdf/animal-action-v2-comparison-a4.pdf)。V2.1／V2.2 沒有顯著提升，正式圖片維持 V2.0，候選只保留為測試紀錄
-- **首批 16 張 V2 動物卡**：[`card/animal-cards-v2-first-16-half-label.html`](card/animal-cards-v2-first-16-half-label.html)；Prompt／審核：[`card/img-prompt/animal-print-v2-first-16.md`](card/img-prompt/animal-print-v2-first-16.md)；列印 PDF：[`output/pdf/animal-fight-v2-first-16-half-label-a4.pdf`](output/pdf/animal-fight-v2-first-16-half-label-a4.pdf)；日期版細節：[`archive/docs/handoffs/2026-07-20-animal-v2-first-16.md`](archive/docs/handoffs/2026-07-20-animal-v2-first-16.md)
+- **首批 16 張 V2 動物卡**：[`card/animal-cards-v2-first-16-half-label.html`](card/animal-cards-v2-first-16-half-label.html)；Prompt／審核：[`card/img-prompt/animal-print-v2-first-16.md`](card/img-prompt/animal-print-v2-first-16.md)；列印 PDF：[`output/pdf/animal-fight-v2-first-16-half-label-a4.pdf`](output/pdf/animal-fight-v2-first-16-half-label-a4.pdf)
 - **第二批 32 張 V2 動物卡**：現有 16 張不重印；A 通用 16＋B 大對決 8＋C 團隊任務 8。來源：[`card/animal-cards-v2-second-32-half-label.html`](card/animal-cards-v2-second-32-half-label.html)；Prompt／三方審核：[`card/img-prompt/animal-print-v2-second-32.md`](card/img-prompt/animal-print-v2-second-32.md)；列印 PDF：[`output/pdf/animal-fight-v2-second-32-half-label-a4.pdf`](output/pdf/animal-fight-v2-second-32-half-label-a4.pdf)。卡面與 JSONL 皆由 build script 從 canonical 資料／審核稿重建；後續批次沿用相同三方選卡、Prompt、生成圖與逐頁 PDF QA 流程，不再逐項詢問 owner。
 - **動物卡版面原型**：[`card/animal-card-final-prototype.html`](card/animal-card-final-prototype.html)（122×175mm、全卡注音、黑白雷射列印）
 - **正式注音字型**：[`card/fonts/bopomofo/`](card/fonts/bopomofo/)（v1.500 固定來源、Bold／Medium subset、corpus、授權、build report）；QA：[`card/bopomofo-coverage-qa.html`](card/bopomofo-coverage-qa.html)、[`output/pdf/bopomofo-font-coverage-qa.pdf`](output/pdf/bopomofo-font-coverage-qa.pdf)

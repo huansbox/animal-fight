@@ -39,4 +39,4 @@ v0.9 prototype 的 DM Web、寶物卡、孩子版揭露卡與兩份正式 PDF �
 
 - 團隊任務修改前先讀 v0.9 設計正本與 `game/dm/rules.test.mjs`。
 - 動物數值或新增動物前先讀 `AGENTS.md` 的 10 步 SOP 與 `docs/attributes.md`。
-- 現行文件留在 `docs/`；被取代但具有追溯價值的規則、測試與 handoff 移到 `archive/`，不直接刪除。
+- 現行文件留在 `docs/`；被取代但具有追溯價值的規則與測試移到 `archive/`，不直接刪除；交接寫在 GitHub Issue，不留 handoff 檔。

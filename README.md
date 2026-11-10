@@ -127,7 +127,7 @@ animal-fight/
 │   ├── attributes.md         # 動物屬性數值表（v2.5）
 │   └── plans/                # 現行規格與仍在使用的設計文件
 ├── archive/
-│   ├── docs/                 # 舊規則、測試、handoff 與設計迭代
+│   ├── docs/                 # 舊規則、測試與設計迭代
 │   └── v0.6/output/pdf/      # v0.6 實體測試包
 └── sim/
     ├── battle_sim_v5.py      # 對戰模擬器（64 隻，新版骰 6 規則）

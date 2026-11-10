@@ -21,7 +21,7 @@
 | 實體卡片 | 首批 16 張動物卡、寶物／區域卡與大型揭露卡 | [`card/`](https://github.com/huansbox/animal-fight/tree/master/card)、[`output/pdf/`](https://github.com/huansbox/animal-fight/tree/master/output/pdf) |
 | 動物大對決 | 實體 1v1 淘汰賽與離線 Web App | [`game/battle-rules.md`](https://github.com/huansbox/animal-fight/blob/master/game/battle-rules.md)、[`game/digital/`](https://github.com/huansbox/animal-fight/tree/master/game/digital) |
 | 動物猜猜看 | 132 題、三提示與全制霸存檔 | [`game/quiz/`](https://github.com/huansbox/animal-fight/tree/master/game/quiz) |
-| 歷史證據 | v0.2～v0.8 規則、測試、handoff 與舊列印包 | [`archive/`](https://github.com/huansbox/animal-fight/tree/master/archive) |
+| 歷史證據 | v0.2～v0.8 規則、測試與舊列印包 | [`archive/`](https://github.com/huansbox/animal-fight/tree/master/archive) |
 
 架構、設計決策、新增動物 SOP 與當前狀態以 [`AGENTS.md`](https://github.com/huansbox/animal-fight/blob/master/AGENTS.md) 為準；接手狀態看 [GitHub Issues](https://github.com/huansbox/animal-fight/issues)。
 
